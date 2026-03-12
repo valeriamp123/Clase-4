@@ -1,0 +1,38 @@
+<DOCTYPE>
+    <html>
+
+    <head>
+    <title>
+    Resultado del modelo    
+    </title>
+    <link rel = "stylesheet" href = "{{ url_for('static', filename='style.css') }}">
+
+    </head>
+
+    <body>
+      <div class ="contenedor">
+        <h1>
+         Modelo de produccion de ventanas
+        </h1>
+
+            <form method="POST">
+                <div>
+                    <input type="number" name="madera" placeholder="Ingrese la utilidad de una ventana de madera" value="0"></input>
+                    <input type="number" name="aluminio" placeholder="Ingrese la utilidad de una ventana de aluminio" value="0"></input>
+                </div>
+                <button type="submit">Resolver el modelo</button>
+            </form>
+        
+        <p>
+            El resultado de la variable x1 es: {{res1}}
+        </p>
+        <p>
+            El resultado de la variable x2 es: {{res2}}
+        </p>
+        <p>
+            El valor de la funcion objetivo es: {{fo}}
+        </p>
+    </div>
+    </body>
+
+ </html>
